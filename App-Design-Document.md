@@ -29,7 +29,7 @@ The users of Group Connect are anyone who wants to be able to keep a group of pe
 
 #### Experience
 
-When a group of people want to split up and still know the locations of others in the group on demand, a group leader would begin by going into the app and creating the group. Then, the group leader would tell the others in the group or send the group code to all members, allowing the members access into the app. Once members join the group, they can see the locations of all members or leave the group. When the people want to meet up, they can simply check the map and see where everybody in the group can meet up easily. Users would have a simple and quick way to see where their friends and family are on demand without having to do anything after making a group.
+When a group of people want to split up and still know the locations of others in the group on demand, a group leader would begin by going into the app and creating the group. Then, the group leader would tell the others in the group or send the group code to all members, allowing the members access into the app. Once members join the group, they can see the locations of all members or leave the group. When the people want to meet up, they can simply check the map and see where everybody in the group can meet up easily. Users would have a simple and quick way to see where their friends and family are on demand without hassle after making a group.
 
 [Back to top ^](#)
 
@@ -43,7 +43,7 @@ When a group of people want to split up and still know the locations of others i
 * Map Screen - Displays group code on top, map in the middle with members' locations, and LEAVE button to leave your current group.
 
 #### External services
-* UserDefaults?
+* UserDefaults
 * Google Maps API
 * Firebase API
 
@@ -70,37 +70,47 @@ When a group of people want to split up and still know the locations of others i
 ### MVP Milestones
 [The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
-1. Google Maps API - Implementing current location - 2 days
-2. Creating Firebase Database - Current Location - 1 day
-3. Users vs Firebase Authentication? (Create Username) - 1 day
-4. Groups in Firebase Database (Creating and Joining Groups) - 4 days
-5. Displaying locations of group members - 2 days
-6. Adding member labels over corresponding location dots - 1 day
-7. Polishing app and UI
+1. Implement Firebase Authentication - User ID and Name Only - 3 days
+2. Make UI for Creating Username - Link with Firebase and UserDefaults - 1 day
+3. Google Maps API - Displaying current location on a map UI - 3 days
+4. Create UI for Creating and Joining Groups - 1 day
+5. Adding groups in Firebase Database (Creating Groups) - 2 days
+6. Joining groups - 1 day
+7. Displaying locations of group members - 3 days
+8. Adding member labels over corresponding location dots - 1 day
+9. Polishing app and UI
+
 
 #### Week 1
-_planning your app_
-* Planning milestones
+* Implement Firebase Authentication - User ID and Name Only - 3 days
+    * Create Firebase Database and Username Creation UI - 1 day
+    * Add Usernames and ID's into Firebase - 2 days
+* Make UI for Creating Username - Link with Firebase and UserDefaults - 1 day
 
 #### Week 2
-* Google Maps API - Current location - 2 days
-* Creating Firebase Database - Current Location - 1 day
+* Google Maps API - Displaying current location on a map UI - 3 days. https://developers.google.com/maps/documentation/ios-sdk/
+https://developers.google.com/places/ios-api/start
+    * Add Cocoapods, Get Google Maps Key, Get Current Location - 1 day
+    * Display Current Location on app
+* Create UI for Creating and Joining Groups - 1 day
 
 #### Week 3
-* Users vs Firebase Authentication? (Create Username) - 1 day
-* Groups in Firebase Database (Creating and Joining Groups) - 4 days
+_finishing a usable build_
+* Adding groups in Firebase Database (Creating Groups) - 2 days
+    * Group Creation and Joining UI - 1 day
+    * Create Groups on Firebase
+* Joining groups - 1 day
 
 #### Week 4
-_finishing a usable build_
-* Displaying locations of group members - 2 days (Usable Build)
+_starting the polish_
+* Displaying locations of group members - 3 days
+    * Organize User Locations into Groups on Firebase - 1 Day
+    * Display locations of other members - 2 days
 * Adding member labels over corresponding location dots - 1 day
 
 #### Week 5
-_starting the polish_
-* Polishing app and UI
-
-#### Week 6
 _submitting to the App Store_
+* Polishing App and UI
 * Completing app for Demo Day
 
 [Back to top ^](#)
