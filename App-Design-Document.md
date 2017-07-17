@@ -13,7 +13,6 @@
     * [Week 3](#week-3)
     * [Week 4](#week-4)
     * [Week 5](#week-5)
-    * [Week 6](#week-6)
 
 ---
 
@@ -68,8 +67,8 @@ When a group of people want to split up and still know the locations of others i
 ---
 
 ### MVP Milestones
-[The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
+General Process:
 1. Implement Firebase Authentication - User ID and Name Only - 3 days
 2. Make UI for Creating Username - Link with Firebase and UserDefaults - 1 day
 3. Google Maps API - Displaying current location on a map UI - 3 days
@@ -82,17 +81,19 @@ When a group of people want to split up and still know the locations of others i
 
 
 #### Week 1
-* Implement Firebase Authentication - User ID and Name Only - 3 days
-    * Create Firebase Database and Username Creation UI - 1 day
-    * Add Usernames and ID's into Firebase - 2 days
-* Make UI for Creating Username - Link with Firebase and UserDefaults - 1 day
+* Make UI for Creating Username - 1 day
+* Implement Firebase Anonymous Authentication - User ID and Name Only - 5 days
+    * Create User and UserService classes - 1 day
+    * Attempt to create users without Authentication - Permission Denied - 2 days
 
 #### Week 2
+* Firebase Anonymous Authentication (Continued)
+    * Add Anonymous Authentication and Store Usernames in Database - 1 day
+* Build UI for Creating and Joining Groups - 1 day
 * Google Maps API - Displaying current location on a map UI - 3 days. https://developers.google.com/maps/documentation/ios-sdk/
 https://developers.google.com/places/ios-api/start
     * Add Cocoapods, Get Google Maps Key, Get Current Location - 1 day
     * Display Current Location on app
-* Create UI for Creating and Joining Groups - 1 day
 
 #### Week 3
 _finishing a usable build_
