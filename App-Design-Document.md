@@ -87,8 +87,9 @@ General Process:
     * Attempt to create users without Authentication - Permission Denied - 2 days
 
 #### Week 2
-* Firebase Anonymous Authentication (Continued)
-    * Add Anonymous Authentication and Store Usernames in Database - 1 day
+* Firebase Anonymous Authentication (Continued) - 1 day
+    * Add Anonymous Authentication and Store Usernames in Database
+    * Implement logged in User logic
 * Build UI for Creating and Joining Groups - 1 day
 * Google Maps API - Displaying current location on a map UI - 3 days. https://developers.google.com/maps/documentation/ios-sdk/
 https://developers.google.com/places/ios-api/start
