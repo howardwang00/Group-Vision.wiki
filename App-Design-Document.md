@@ -85,6 +85,7 @@ General Process:
 * Implement Firebase Anonymous Authentication - User ID and Name Only - 5 days
     * Create User and UserService classes - 1 day
     * Attempt to create users without Authentication - Permission Denied - 2 days
+    * https://firebase.google.com/docs/auth/ios/anonymous-auth
 
 #### Week 2
 * Firebase Anonymous Authentication (Continued) - 1 day
