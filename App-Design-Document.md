@@ -79,6 +79,12 @@ General Process:
 8. Adding member labels over corresponding location dots - 1 day
 9. Polishing app and UI
 
+Possible Extra Features:
+* Changing Username - Separate Screen from Create Username
+* Joining Multiple Groups
+* Scannable Group QR Code
+* Tutorial/Help
+* Indicate Meetup Locations
 
 #### Week 1
 * Make UI for Creating Username - 1 day
