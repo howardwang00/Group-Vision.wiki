@@ -85,6 +85,7 @@ Possible Extra Features:
 * Scannable Group QR Code
 * Tutorial/Help
 * Indicate Meetup Locations
+* Group Expiration Time - set by leader or member
 
 #### Week 1
 * Make UI for Creating Username - 1 day
