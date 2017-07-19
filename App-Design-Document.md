@@ -37,8 +37,8 @@ When a group of people want to split up and still know the locations of others i
 ### Technical
 
 #### Screens
-* Username Screen - set your name!
-* Start Screen - Enter in group code and tap JOIN to enter an existing group, or tap CREATE to make your own group!
+* Create Username Screen - set your name!
+* Group Screen - Enter in group code and tap JOIN to enter an existing group, or tap CREATE to make your own group!
 * Map Screen - Displays group code on top, map in the middle with members' locations, and LEAVE button to leave your current group.
 
 #### External services
@@ -48,13 +48,13 @@ When a group of people want to split up and still know the locations of others i
 
 #### Views, View Controllers, and other Classes
 * Views
-  * Username Screen View
+  * Create Username Screen View
   * Group Choosing View
   * Map Screen View
 * View Controllers
   * CreateUsernameViewController
-  * ChooseGroupViewController
-  * GroupMapViewController
+  * GroupViewController
+  * MapViewController
 * Other Classes
   * LocationService.swift
 
