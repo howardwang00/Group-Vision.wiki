@@ -86,6 +86,7 @@ Possible Extra Features:
 * Tutorial/Help
 * Indicate Meetup Locations
 * Group Expiration Time - set by leader or member
+* Group list - Tap Name to go to their location. Bar similar to Slack
 
 #### Week 1
 * Make UI for Creating Username - 1 day
