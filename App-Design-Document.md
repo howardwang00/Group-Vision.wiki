@@ -13,6 +13,8 @@
     * [Week 3](#week-3)
     * [Week 4](#week-4)
     * [Week 5](#week-5)
+  * [Possible Extra Features](#extras)
+  * [Possible Edge Cases](#edge-cases)
 
 ---
 
@@ -79,16 +81,6 @@ General Process:
 8. Adding member labels over corresponding location dots - 1 day
 9. Polishing app and UI
 
-Possible Extra Features:
-* Changing Username - Separate Screen from Create Username
-* Joining Multiple Groups
-* Scannable Group QR Code
-* Tutorial/Help
-* Indicate Meetup Locations
-* Group Expiration Time - set by leader or member
-* Group list - Tap Name to go to their location. Bar similar to Slack
-* Customizable Dot
-
 #### Week 1
 * Make UI for Creating Username - 1 day
 * Implement Firebase Anonymous Authentication - User ID and Name Only - 5 days
@@ -124,4 +116,18 @@ _submitting to the App Store_
 * Polishing App and UI
 * Completing app for Demo Day
 
-[Back to top ^](#)
+[Back to top ^](#)'
+
+
+### Possible Extra Features
+* Changing Username - Separate Screen from Create Username
+* Joining Multiple Groups
+* Scannable Group QR Code
+* Tutorial/Help
+* Indicate Meetup Locations
+* Group Expiration Time - set by leader or member
+* Group list - Tap Name to go to their location. Bar similar to Slack
+* Customizable Dot
+
+### Possible Edge Cases
+* System Reaches Maximum Number of Groups - Group Code Generation Slows Down with more existing groups, and then Crashes at Maximum Number
