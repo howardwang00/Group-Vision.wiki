@@ -100,23 +100,22 @@ Possible Extra Features:
     * Add Anonymous Authentication and Store Usernames in Database
     * Implement logged in User logic
 * Build UI for Creating and Joining Groups - 1 day
-* Google Maps API - Displaying current location on a map UI - 3 days. https://developers.google.com/maps/documentation/ios-sdk/
+* Google Maps API - Displaying current location on a map UI - 1 days. https://developers.google.com/maps/documentation/ios-sdk/
 https://developers.google.com/places/ios-api/start
-    * Add Cocoapods, Get Google Maps Key, Get Current Location - 1 day
+    * Add Cocoapods, Get Google Maps Key, Get Current Location
     * Display Current Location on app
+* Adding groups in Firebase Database (Creating Groups) - 2 days
+    * Group Creation and Joining UI, Create Groups on Firebase - 1 day
+    * Joining Groups, Put Location on Firebase - 1 day
 
 #### Week 3
 _finishing a usable build_
-* Adding groups in Firebase Database (Creating Groups) - 2 days
-    * Group Creation and Joining UI - 1 day
-    * Create Groups on Firebase
-* Joining groups - 1 day
-
-#### Week 4
-_starting the polish_
 * Displaying locations of group members - 3 days
     * Organize User Locations into Groups on Firebase - 1 Day
     * Display locations of other members - 2 days
+
+#### Week 4
+_starting the polish_
 * Adding member labels over corresponding location dots - 1 day
 
 #### Week 5
