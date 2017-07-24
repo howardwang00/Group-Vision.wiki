@@ -132,6 +132,3 @@ _submitting to the App Store_
 * Group Expiration Time - set by leader or member
 * Group list - Tap Name to go to their location. Bar similar to Slack
 * Customizable Dot
-
-### Possible Edge Cases
-* System Reaches Maximum Number of Groups - Group Code Generation Slows Down with more existing groups, and then Crashes at Maximum Number
