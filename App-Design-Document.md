@@ -106,6 +106,7 @@ _finishing a usable build_
 * Groups
     * Use Dictionary Keys for Groups - 1 day
     * Joining Groups, Put Location on Firebase - 1 day
+* Get Location of Users Even When App is Closed
 * Displaying locations of group members - 3 days
     * Organize User Locations into Groups on Firebase - 1 Day
     * Display locations of other members - 2 days
