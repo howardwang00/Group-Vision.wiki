@@ -47,6 +47,7 @@ When a group of people want to split up and still know the locations of others i
 * UserDefaults
 * Google Maps API
 * Firebase API
+* Geofire - https://github.com/firebase/geofire-objc
 
 #### Views, View Controllers, and other Classes
 * Views
@@ -98,11 +99,13 @@ https://developers.google.com/places/ios-api/start
     * Add Cocoapods, Get Google Maps Key, Get Current Location
     * Display Current Location on app
 * Adding groups in Firebase Database (Creating Groups) - 2 days
-    * Group Creation and Joining UI, Create Groups on Firebase - 1 day
-    * Joining Groups, Put Location on Firebase - 1 day
+    * Group Creation and Joining UI, Create Groups on Firebase - 2 day
 
 #### Week 3
 _finishing a usable build_
+* Groups
+    * Use Dictionary Keys for Groups - 1 day
+    * Joining Groups, Put Location on Firebase - 1 day
 * Displaying locations of group members - 3 days
     * Organize User Locations into Groups on Firebase - 1 Day
     * Display locations of other members - 2 days
