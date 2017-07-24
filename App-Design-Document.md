@@ -13,7 +13,6 @@
     * [Week 3](#week-3)
     * [Week 4](#week-4)
     * [Week 5](#week-5)
-  * [Possible Extra Features](#extras)
 
 ---
 
@@ -119,15 +118,4 @@ _submitting to the App Store_
 * Polishing App and UI
 * Completing app for Demo Day
 
-[Back to top ^](#)'
-
-
-### Possible Extra Features
-* Changing Username - Separate Screen from Create Username
-* Joining Multiple Groups
-* Scannable Group QR Code
-* Tutorial/Help
-* Indicate Meetup Locations
-* Group Expiration Time - set by leader or member
-* Group list - Tap Name to go to their location. Bar similar to Slack
-* Customizable Dot
+[Back to top ^](#)
