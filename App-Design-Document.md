@@ -96,21 +96,21 @@ General Process:
 https://developers.google.com/places/ios-api/start
     * Add Cocoapods, Get Google Maps Key, Get Current Location
     * Display Current Location on app
-* Adding groups in Firebase Database (Creating Groups) - 2 days
-    * Group Creation and Joining UI, Create Groups on Firebase - 2 day
+* Group Creation and Joining UI, Create Groups on Firebase - 2 day
 
 #### Week 3
 _finishing a usable build_
 * Groups
     * Use Dictionary Keys for Groups - 1 day
+    * Displaying Group Code and Leaving Groups - 1 day
     * Joining Groups, Put Location on Firebase - 1 day
-* Get Location of Users Even When App is Closed
-* Displaying locations of group members - 3 days
-    * Organize User Locations into Groups on Firebase - 1 Day
-    * Display locations of other members - 2 days
+* Get Location of Users Even When App is Closed - 1 day
 
 #### Week 4
 _starting the polish_
+* Displaying locations of group members - 3 days
+    * Organize User Locations into Groups on Firebase - 1 Day
+    * Display locations of other members - 2 days
 * Adding member labels over corresponding location dots - 1 day
 
 #### Week 5
