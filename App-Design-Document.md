@@ -69,17 +69,6 @@ When a group of people want to split up and still know the locations of others i
 
 ### MVP Milestones
 
-General Process:
-1. Implement Firebase Authentication - User ID and Name Only - 3 days
-2. Make UI for Creating Username - Link with Firebase and UserDefaults - 1 day
-3. Google Maps API - Displaying current location on a map UI - 3 days
-4. Create UI for Creating and Joining Groups - 1 day
-5. Adding groups in Firebase Database (Creating Groups) - 2 days
-6. Joining groups - 1 day
-7. Displaying locations of group members - 3 days
-8. Adding member labels over corresponding location dots - 1 day
-9. Polishing app and UI
-
 #### Week 1
 * Make UI for Creating Username - 1 day
 * Implement Firebase Anonymous Authentication - User ID and Name Only - 5 days
