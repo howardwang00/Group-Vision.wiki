@@ -92,7 +92,8 @@ _finishing a usable build_
 * Groups
     * Use Dictionary Keys for Groups - 1 day
     * Displaying Group Code and Leaving Groups - 1 day
-    * Joining Groups, Put Location on Firebase - 1 day
+    * Joining Groups, Put Location on Firebase. Add Leave Confirmation - 1 day
+* Alert for non-existing group, Stay in Group When App Boots
 * Get Location of Users Even When App is Closed - 1 day
 
 #### Week 4
