@@ -94,19 +94,21 @@ _finishing a usable build_
     * Use Dictionary Keys for Groups - 1 day
     * Displaying Group Code and Leaving Groups - 1 day
     * Joining Groups, Put Location on Firebase. Add Leave Confirmation - 1 day
-* Alert for non-existing group, Stay in Group When App Boots
-* Get Location of Users Even When App is Closed - 1 day
+    * Alert for non-existing group, Stay in Group When App Boots
+* Displaying locations of group members - 4 days
+    * Use Markers to Display Group Member Locations - 1 day
+    * Customize Markers to Look like dots - 1 day
+
 
 #### Week 4
 _starting the polish_
-* Displaying locations of group members - 3 days
-    * Organize User Locations into Groups on Firebase - 1 Day
-    * Display locations of other members - 2 days
-* Adding member labels over corresponding location dots - 1 day
+* Displaying locations of group members - cont
+    * Show username when tapping dot - 1 day
+    * Show time last active when tapping dot - 1 day
 
 #### Week 5
 _submitting to the App Store_
 * Polishing App and UI
-* Completing app for Demo Day
+* Submit to App Store
 
 [Back to top ^](#)
