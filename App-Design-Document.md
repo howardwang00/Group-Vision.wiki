@@ -82,7 +82,7 @@ When a group of people want to split up and still know the locations of others i
     * Add Anonymous Authentication and Store Usernames in Database
     * Implement logged in User logic
 * Build UI for Creating and Joining Groups - 1 day
-* Google Maps API - Displaying current location on a map UI - 1 days. https://developers.google.com/maps/documentation/ios-sdk/
+* Google Maps API - Displaying current location on a map UI - 1 day https://developers.google.com/maps/documentation/ios-sdk/
 https://developers.google.com/places/ios-api/start
     * Add Cocoapods, Get Google Maps Key, Get Current Location
     * Display Current Location on app
