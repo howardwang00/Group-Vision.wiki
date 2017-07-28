@@ -58,10 +58,10 @@ When a group of people want to split up and still know the locations of others i
   * GroupViewController
   * MapViewController
 * Other Classes
+  * GroupService.swift
   * LocationService.swift
 
 #### Data models
-* Group.swift
 * User.swift
 
 [Back to top ^](#)
