@@ -97,13 +97,13 @@ _finishing a usable build_
     * Alert for non-existing group, Stay in Group When App Boots
 * Displaying locations of group members - 4 days
     * Use Markers to Display Group Member Locations - 1 day
-    * Customize Markers to Look like dots - 1 day
+    * Show username when tapping dot, Refactor Firebase Database for Usernames - 1 day
 
 
 #### Week 4
 _starting the polish_
 * Displaying locations of group members - cont
-    * Show username when tapping dot - 1 day
+    * Customize Markers to Look like dots - 1 day
     * Show time last active when tapping dot - 1 day
 
 #### Week 5
