@@ -45,7 +45,8 @@ When a group of people want to split up and still know the locations of others i
 * UserDefaults
 * Google Maps API
 * Firebase API
-* Marker Icons: https://www.flaticon.com/free-icon/rec_183627
+* Marker Icons: https://www.flaticon.com/free-icon/rec_183627. 
+    * https://support.flaticon.com/hc/en-us/articles/207248209-How-I-must-insert-the-attribution-
 * https://color.adobe.com/
 * https://coolors.co/ef271b-f75c03-004e64-ffae03-00cc66
 
