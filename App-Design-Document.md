@@ -50,6 +50,7 @@ When a group of people want to split up and still know the locations of others i
     * Possible Choices:
         * https://www.flaticon.com/free-icon/rec_196107
         * https://www.flaticon.com/free-icon/rec_183627
+        * https://www.flaticon.com/free-icon/dot-inside-a-circle_106874
 
 * https://color.adobe.com/
 * https://coolors.co/ef271b-f75c03-004e64-ffae03-00cc66
