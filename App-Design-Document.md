@@ -103,12 +103,29 @@ _finishing a usable build_
 #### Week 4
 _starting the polish_
 * Displaying locations of group members - cont
-    * Customize Markers to Look like dots - 1 day
-    * Show time last active when tapping dot - 1 day
+    * Group Code Alert Controller Customize Markers, Show time last active when tapping dot - 1 day
+    * Work out App Design and UI, Add Changing Username in Separate Screen from CreateUsername - 1 day
+    * Color Scheme and Fonts Design of App, Push to App Store - 1 day
 
 #### Week 5
 _submitting to the App Store_
-* Polishing App and UI
-* Submit to App Store
+    * Add Extra Features
+
+
+​#### Extra Features:
+* Joining Multiple Groups
+* More Security for Groups - Password
+* Tutorial/Help
+* Indicate Meetup Locations
+* Group Leader - Ban People From Groups
+* Group Expiration Time - set by leader or member
+* Group list - Tap Name to go to their location. Bar similar to Slack
+* Customizable Location Dot
+* Animations for Markers - Failed to work
+* Share Group Code Using IMessage/text
+* Tell Users to Turn Auto Capitalization On for Entering Group Code
+* Location Radius
+* Zooming out - Nearby Markers Merge
+* Scannable Group QR Code
 
 [Back to top ^](#)
