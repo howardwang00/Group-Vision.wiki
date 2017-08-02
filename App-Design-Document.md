@@ -112,7 +112,7 @@ _starting the polish_
 * Displaying locations of group members - cont
     * Group Code Alert, Customize Markers - 1 day
     * Show time last active when tapping dot, Work out App Design and UI, Add Changing Username in Separate Screen from CreateUsername - 1 day
-    * Color Scheme and Fonts Design of App, Push to App Store - 1 day
+    * Color Scheme and Fonts Design of App, Add Launch Screen, Push to App Store - 1 day
 
 #### Week 5
 _submitting to the App Store_
