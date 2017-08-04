@@ -124,6 +124,7 @@ _submitting to the App Store_
 * More Security for Groups - Password
 * Tutorial/Help
 * Indicate Meetup Locations
+* Meetup Nofications
 * Group Leader - Ban People From Groups
 * Group Expiration Time - set by leader or member
 * Group list - Tap Name to go to their location. Bar similar to Slack
