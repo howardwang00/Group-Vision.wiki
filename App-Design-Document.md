@@ -126,6 +126,7 @@ _submitting to the App Store_
 * Tutorial/Help
 * Indicate Meetup Locations
 * Meetup Nofications
+* Animate Meetup - https://medium.com/@RobertGummesson/a-look-at-uiview-animation-curves-part-1-191d9e6de0ab
 * Group Leader - Ban People From Groups
 * Group Expiration Time - set by leader or member
 * Group list - Tap Name to go to their location. Bar similar to Slack
