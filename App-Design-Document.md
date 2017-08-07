@@ -112,11 +112,13 @@ _finishing a usable build_
 _starting the polish_
 * Displaying locations of group members - cont
     * Group Code Alert, Customize Markers - 1 day
-    * Show time last active when tapping dot, Work out App Design and UI, Add Changing Username in Separate Screen from CreateUsername - 1 day
-    * Color Scheme and Fonts Design of App, Add Launch Screen, Push to App Store - 1 day
+    * Show time last active when tapping dot - 1 day
+    * Work out App Design and UI, Add Changing Username in Separate Screen from CreateUsername - 1 day
+    * Adding Meetup Locations, Creating markers for meetup, Adding Confirmation Button - 2 days
 
 #### Week 5
 _submitting to the App Store_
+    * Color Scheme and Fonts Design of App, Add Launch Screen, Push to App Store - 1 day
     * Add Extra Features
 
 
