@@ -118,7 +118,9 @@ _starting the polish_
 
 #### Week 5
 _submitting to the App Store_
-    * Color Scheme and Fonts Design of App, Add Launch Screen, Push to App Store - 1 day
+    * Revert Meetups, Color Scheme for Create Username - 1 day
+    * Color Scheme and Fonts Design of App - 1 day
+    * Add Launch Screen, Push to App Store - 1 day
     * Add Extra Features
 
 
