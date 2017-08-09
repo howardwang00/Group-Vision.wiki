@@ -120,7 +120,7 @@ _starting the polish_
 _submitting to the App Store_
   * Revert Meetups, Color Scheme for Create Username - 1 day
   * Color Scheme and Fonts Design of App - 1 day
-  * Add Launch Screen, Push to App Store - 1 day
+  * Add Launch Screen?, Push to App Store (Icon, Keywords, Screenshot, and Description) - 1 day
   * Add Extra Features
 
 
