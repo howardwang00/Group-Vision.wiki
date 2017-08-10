@@ -120,8 +120,8 @@ _submitting to the App Store_
 * Push to App Store
   * Add Launch Screen, Icon, Loading Indicator - 1 day
   * Submit - Keywords, Screenshot, and Description - 1 day
+* Add Reporting System After Submission
 
-* Add Extra Features
 
 
 ​#### Extra Features:
